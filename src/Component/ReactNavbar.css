@@ -1,0 +1,15 @@
+.navbar-dark-custom {
+  background-color: #2d2d2d !important;
+  padding: 12px 0;
+}
+
+.navbar-dark-custom .navbar-nav .nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  margin-right: 16px;
+  transition: color 0.2s;
+}
+
+.navbar-dark-custom .navbar-brand {
+  color: #ffffff;
+}
